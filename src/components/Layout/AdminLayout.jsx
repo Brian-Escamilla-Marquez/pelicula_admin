@@ -12,7 +12,7 @@ export default function AdminLayout({ children }) {
       {/* Contenido Principal con bordes redondeados extremos */}
       <div className="flex-1 flex flex-col glass-panel rounded-[2.5rem] overflow-hidden border border-white/5">
         <header className="h-20 px-10 flex items-center justify-between border-b border-white/5 bg-white/2">
-          <div className="lg:hidden italic font-serif text-elixir-gold text-xl">Elixir</div>
+          <div className="lg:hidden italic font-serif text-elixir-gold text-xl">Elixir_Peliculas</div>
           <div className="flex items-center gap-4 ml-auto">
             <div className="h-2 w-2 rounded-full bg-green-500 animate-pulse"></div>
             <span className="text-[10px] tracking-[0.4em] text-gray-500 uppercase font-bold">Bodega Online</span>

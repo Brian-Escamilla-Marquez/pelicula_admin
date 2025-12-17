@@ -67,7 +67,7 @@ const handleSave = async (e) => {
       <div className="flex justify-between items-center mb-10">
         <div>
           <h2 className="text-4xl font-serif italic text-white">Inventario</h2>
-          <p className="text-gray-600 text-[10px] tracking-widest mt-2 uppercase">Gestión de barricas y botellas</p>
+          <p className="text-gray-600 text-[10px] tracking-widest mt-2 uppercase">Getion de Peliculas</p>
         </div>
         <button onClick={() => handleOpenModal()} className="bg-elixir-gold text-black p-5 rounded-full hover:rotate-90 transition-all duration-500 shadow-xl shadow-yellow-900/20">
           <Plus />
